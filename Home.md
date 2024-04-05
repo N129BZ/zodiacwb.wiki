@@ -1,4 +1,4 @@
-# Welcome to the zodiacwb wiki!
+# Welcome to the Zodiac Weight and Balance application wiki!
 
 ## How it works:
 
