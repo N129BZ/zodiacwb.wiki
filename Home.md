@@ -2,6 +2,20 @@
 
 ## How it works:
 
-1. Enter your measured empty weights and arms in the upper section
-2. Enter your load weights in the lower section
-3. View the placement of the colored dot and cg data in the shaded chart, or go to aircraft view to see it on the aircraft itself.
+1. Enter your measured empty weights and arms in the boxes - weights & arms for your specific Zenith 601xl/650 aircraft
+2. Enter your load weights
+3. View the placement of the colored dot and cg data in the shaded chart and on the image of the airplane itself...
+4. Save the W&B data so it becomes the default when re-starting the application
+5. Print a screenshot of the results for your records  
+
+## Notes:  
+
+The configuration file, zenithwb.json, is stored in the user data directory - 
+> In Windows, this will be in C:\users\<your user name>\AppData\remote\zodiacwb\
+ 
+> In Linux, this will be in  \home\<your user name>\.config\zodiacwb\ 
+
+> If you upgrade to a newer version, the previous configuration file will still be used **UNLESS...**
+>> New configuration settings have been implemented. If so, this file should be deleted and the application install will re-create a newer version of it...
+
+>> **See release notes for any changes to the zodiacwb.json configuration file and if replacement is necessary!**
