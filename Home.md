@@ -2,11 +2,12 @@
 
 ## How it works:
 
-1. Enter your measured empty weights and arms in the boxes - weights & arms for your specific Zenith 601xl/650 aircraft
-2. Enter your load weights
-3. View the placement of the colored dot and cg data in the shaded chart and on the image of the airplane itself...
-4. Save the W&B data so it becomes the default when re-starting the application
-5. Print a screenshot of the results for your records  
+1. Use top menu to select your desired **Unit of Measure** - Imperial (pounds) or Metric (kilograms) 
+2. Enter your measured empty weights and arms in the boxes - weights & arms for your specific Zenith 601xl/650 aircraft
+3. Enter your load weights
+4. View the placement of the colored dot and cg data in the shaded chart and on the image of the airplane itself...
+5. Save the W&B data so it becomes the default when re-starting the application
+6. Print a screenshot of the results for your records  
 
 ## Notes:  
 
