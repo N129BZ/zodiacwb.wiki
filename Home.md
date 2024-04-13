@@ -11,11 +11,11 @@
 ## Notes:  
 
 The configuration file, zenithwb.json, is stored in the user data directory - 
-> In Windows, this will be in C:\users\<your user name>\AppData\remote\zodiacwb\
+- **In Windows**, this will be in C:\users\ **your user name** \AppData\remote\zodiacwb\
  
-> In Linux, this will be in  \home\<your user name>\.config\zodiacwb\ 
+- **In Linux**, this will be in  /home/ **your user name** /.config/zodiacwb/ 
 
-> If you upgrade to a newer version, the previous configuration file will still be used **UNLESS...**
->> New configuration settings have been implemented. If so, this file should be deleted and the application install will re-create a newer version of it...
+- If you upgrade to a newer version, the previous configuration file will still be used **UNLESS...**
+-- New configuration settings have been implemented. If so, this file should be deleted and the application install will re-create a newer version of it...
 
->> **See release notes for any changes to the zodiacwb.json configuration file and if replacement is necessary!**
+**See release notes for any changes to this configuration file and if replacement is necessary!**
