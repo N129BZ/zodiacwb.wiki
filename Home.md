@@ -20,4 +20,4 @@ The configuration file, zenithwb.json, is stored in the user data directory -
 - If you upgrade to a newer version, the previous configuration file will still be used **UNLESS...**
 -- New configuration settings have been implemented. If so, this file should be deleted and the application install will re-create a newer version of it...
 
-**See release notes for any changes to this configuration file and if replacement is necessary!**
+**See release notes for any changes to this configuration file and if replacement is necessary! (most likely not necessary)**
