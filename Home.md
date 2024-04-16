@@ -2,10 +2,10 @@
 
 ## How it works:
 
-1. Use top menu to select your desired **Unit of Measure** - Imperial (pounds) or Metric (kilograms) 
-2. Enter your measured empty weights and arms in empty weight/arm entry area  
-   If your POH lists arms in inches, **multiply inches x 25.4 and round off any decimal value**  
-3. Enter your load weights - load arms are specified by Zenith and cannot be changed  
+1. Use top menu to select your desired **Units of Measure** - Weight in Pounds or Weight in Kilograms 
+2. Enter your measured empty weights and arms in empty weight/arm entry area   
+   If your POH lists arms in inches, **enter Convert Mode via menu select: Units of Measure -> Convert Mode - Inches to Millimeters** and your inch arms will be immediately converted to millimeters  
+3. Enter your load weights - load arms were specified by Zodiac designer Chris Heintz and cannot be changed  
 4. View the placement of the colored dot and cg data in the shaded chart and on the image of the airplane itself...
 5. Save your W&B data so it becomes the default when re-starting the application
 6. Print a screenshot of the results for your records  
